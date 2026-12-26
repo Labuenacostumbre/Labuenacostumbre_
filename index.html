@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>La Buena Costumbre | Navidad</title>
-<meta name="description" content="Esta Navidad regalá buenas costumbres. Descubrí nuestros mates, termos y accesorios.">
+<title>La Buena Costumbre | Catálogo</title>
+<meta name="description" content="Descubrí mates, termos, materas y accesorios en La Buena Costumbre.">
 
 <style>
 * {
@@ -15,39 +15,24 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: Georgia, serif;
   background: #f7f3ed;
   color: #493525;
 }
 
-/* CINTA NAVIDEÑA */
-
-.navidad {
-  background: #70443d;
-  color: #fff8ed;
-  text-align: center;
-  padding: 11px 8px;
-  font-size: 12px;
-  letter-spacing: 1.5px;
-}
-
-.navidad span {
-  margin: 0 7px;
-}
-
 /* ENCABEZADO */
 
 header {
-  background:
-    radial-gradient(circle at 8% 15%, #ffffff55 2px, transparent 3px),
-    radial-gradient(circle at 90% 20%, #ffffff55 2px, transparent 3px),
-    #eee4d6;
+  background: #eee4d6;
   text-align: center;
   padding: 30px 15px 35px;
-  position: relative;
-  overflow: hidden;
   border-bottom: 2px solid #d8c5ad;
+  position: relative;
 }
 
 .logo-img {
@@ -78,31 +63,66 @@ header h1 {
   font-size: 13px;
 }
 
-.adornos {
-  position: absolute;
-  font-size: 25px;
-  opacity: 0.65;
+/* BANNER NUEVOS INGRESOS */
+
+.banner {
+  background: linear-gradient(120deg, #e5d8c6, #f1e9de, #e5d8c6);
+  text-align: center;
+  padding: 48px 20px;
+  border-bottom: 1px solid #d8c5ad;
 }
 
-.adornos.izquierda {
-  left: 18px;
-  top: 20px;
+.banner-etiqueta {
+  display: inline-block;
+  background: #70443d;
+  color: #fff8ed;
+  padding: 7px 18px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
 }
 
-.adornos.derecha {
-  right: 18px;
-  top: 20px;
+.banner h2 {
+  font-size: 35px;
+  font-weight: normal;
+  line-height: 1.3;
+  margin-bottom: 12px;
+}
+
+.banner p {
+  color: #755b46;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 23px;
+}
+
+.banner a {
+  display: inline-block;
+  background: #70443d;
+  color: white;
+  text-decoration: none;
+  padding: 13px 28px;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.banner a:hover {
+  background: #493525;
+}
+
+.banner-detalle {
+  color: #9a6556;
+  margin-top: 22px;
+  letter-spacing: 8px;
 }
 
 /* PORTADA */
 
 .hero {
   text-align: center;
-  padding: 55px 20px;
-  background:
-    linear-gradient(#e5d8c6ee, #e5d8c6ee);
+  padding: 50px 20px;
+  background: #e5d8c6;
   border-bottom: 1px solid #d6c3aa;
-  position: relative;
 }
 
 .hero .etiqueta {
@@ -177,7 +197,6 @@ header h1 {
   border: 1px solid #e8ded1;
   cursor: pointer;
   transition: transform 0.2s;
-  position: relative;
 }
 
 .producto:active {
@@ -287,7 +306,7 @@ header h1 {
   }
 }
 
-/* REGALOS NAVIDEÑOS */
+/* REGALOS */
 
 .regalos {
   background: #eee4d6;
@@ -378,20 +397,17 @@ footer .estrella {
   .hero h2 {
     font-size: 38px;
   }
+
+  .banner h2 {
+    font-size: 43px;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<div class="navidad">
-  <span>✦</span> EDICIÓN ESPECIAL DE NAVIDAD <span>✦</span>
-</div>
-
 <header>
-  <div class="adornos izquierda">✦</div>
-  <div class="adornos derecha">🎄</div>
-
   <img src="logo.jpg.PNG" alt="La Buena Costumbre" class="logo-img">
 
   <h1>La Buena Costumbre</h1>
@@ -404,23 +420,43 @@ footer .estrella {
   </a>
 </header>
 
-<section class="hero">
-  <div class="etiqueta">NAVIDAD 2026</div>
+<!-- BANNER -->
 
-  <h2>Esta Navidad, regalá<br> buenas costumbres.</h2>
+<section class="banner">
+  <div class="banner-etiqueta">✦ NUEVOS INGRESOS ✦</div>
+
+  <h2>¡Hay novedades<br>en La Buena Costumbre!</h2>
 
   <p>
-    Encontrá ese detalle especial para sorprender
-    a quienes más querés.<br>
-    Regalos para compartir momentos y crear recuerdos.
+    Seguimos sumando productos para acompañar<br>
+    tus buenas costumbres.
   </p>
 
-  <div class="detalle">✦ ❄ ✦</div>
+  <a href="#catalogo">VER CATÁLOGO</a>
+
+  <div class="banner-detalle">✦ ❧ ✦</div>
 </section>
 
-<main class="catalogo">
+<!-- PORTADA -->
+
+<section class="hero">
+  <div class="etiqueta">NUESTRO CATÁLOGO</div>
+
+  <h2>Las buenas costumbres<br>se comparten.</h2>
+
+  <p>
+    Encontrá mates, termos y accesorios<br>
+    para disfrutar y regalar.
+  </p>
+
+  <div class="detalle">✦ ❧ ✦</div>
+</section>
+
+<!-- PRODUCTOS -->
+
+<main class="catalogo" id="catalogo">
   <h2>Nuestros productos</h2>
-  <p class="intro">Un regalo especial para cada buena costumbre.</p>
+  <p class="intro">Un detalle especial para cada buena costumbre.</p>
 
   <div class="separador">❧ ✦ ❧</div>
 
@@ -444,7 +480,7 @@ footer .estrella {
 
     <article class="producto" onclick="abrirProducto(this)">
       <div class="foto">
-        <img src="imperial.jpg.HEIC" alt="Mate imperial boca de acero lisa">
+        <img src="imperial.jpg.HEIC" alt="Mate imperial">
       </div>
       <h3>Mate imperial boca de acero lisa</h3>
       <p class="precio">$ 990</p>
@@ -490,35 +526,91 @@ footer .estrella {
       <p class="precio">$ 790</p>
     </article>
 
+    <!-- NUEVOS INGRESOS -->
+
+    <article class="producto" onclick="abrirProducto(this)">
+      <div class="foto">
+        <img src="limpiabombilla.jpg.heic" alt="Limpiabombillas">
+      </div>
+      <h3>Limpiabombillas</h3>
+      <p class="precio">$ 40</p>
+    </article>
+
+    <article class="producto" onclick="abrirProducto(this)">
+      <div class="foto">
+        <img src="materas.jpg.heic" alt="Materas">
+      </div>
+      <h3>Materas</h3>
+      <p class="precio">$ 680</p>
+    </article>
+
+    <article class="producto" onclick="abrirProducto(this)">
+      <div class="foto">
+        <img src="llavero.jpg.JPG" alt="Llaveros">
+      </div>
+      <h3>Llaveros</h3>
+      <p class="precio">$ 350</p>
+    </article>
+
+    <article class="producto" onclick="abrirProducto(this)">
+      <div class="foto">
+        <img src="matealgarrobo.jpg.JPG" alt="Mate de algarrobo">
+      </div>
+      <h3>Mate de algarrobo</h3>
+      <p class="precio">$ 1.490</p>
+    </article>
+
+    <article class="producto" onclick="abrirProducto(this)">
+      <div class="foto">
+        <img src="termonegro .jpg.HEIC" alt="Termo negro">
+      </div>
+      <h3>Termo negro</h3>
+      <p class="precio">$ 990</p>
+    </article>
+
   </div>
 </main>
 
+<!-- REGALOS -->
+
 <div class="regalos">
-  <p class="pequeno">✦ PARA ESTA NAVIDAD ✦</p>
+  <p class="pequeno">✦ PARA REGALAR O REGALARTE ✦</p>
+
   <h2>Las buenas costumbres<br>también se regalan.</h2>
+
   <p>
     Elegí tu favorito y prepará una sorpresa especial.<br>
     Consultanos por disponibilidad y presentación para regalo.
   </p>
+
   <div class="detalle">🎁</div>
 </div>
 
-<!-- VENTANA PARA VER EL PRODUCTO -->
+<!-- VENTANA DE PRODUCTO -->
 
 <div class="modal" id="modal" onclick="cerrarProducto(event)">
   <div class="modal-contenido">
-    <button class="cerrar" onclick="cerrarProducto(event)" aria-label="Cerrar">×</button>
+
+    <button class="cerrar"
+      onclick="cerrarProducto(event)"
+      aria-label="Cerrar">×</button>
+
     <img class="modal-imagen" id="imagenGrande" src="" alt="">
+
     <h2 id="nombreGrande"></h2>
     <p class="precio" id="precioGrande"></p>
+
   </div>
 </div>
 
+<!-- CONTACTO -->
+
 <section class="contacto">
-  <h2>¿Encontraste tu regalo?</h2>
+  <h2>¿Encontraste tu favorito?</h2>
+
   <p>
     Escribinos y te ayudamos a elegir.<br>
-    ¡Hagamos que esta Navidad tenga buenas costumbres!
+    ¡Estamos para asesorarte!
   </p>
 
   <div class="botones">
@@ -529,12 +621,13 @@ footer .estrella {
   </div>
 </section>
 
+<!-- PIE DE PÁGINA -->
+
 <footer>
-  <div class="estrella">✦ ❄ ✦</div>
+  <div class="estrella">✦ ❧ ✦</div>
   <p>La Buena Costumbre</p>
   <p>Las buenas costumbres se comparten.</p>
   <p>@labuenacostumbre_</p>
-  <p>🎄 Feliz Navidad 🎄</p>
 </footer>
 
 <script>
