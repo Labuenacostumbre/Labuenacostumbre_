@@ -178,6 +178,39 @@ header h1 {
   display: block;
 }
 
+/* DESLIZAR FOTOS DEL PRODUCTO */
+
+.foto-carrusel {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.foto-carrusel::-webkit-scrollbar {
+  display: none;
+}
+
+.foto-carrusel img {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  scroll-snap-align: start;
+}
+
+.indicador-fotos {
+  text-align: center;
+  color: #876c54;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 5px;
+}
+
 .producto h3 {
   font-size: 15px;
   font-weight: normal;
@@ -452,10 +485,16 @@ footer .estrella {
       <p class="precio">$ 290</p>
     </article>
 
+    <!-- POSA MATE CON COSTURA: DOS FOTOS PARA DESLIZAR -->
+
     <article class="producto" onclick="abrirProducto(this)">
       <div class="foto">
-        <img src="costura.jpg.jpg" alt="Posa mate con costura">
+        <div class="foto-carrusel">
+          <img src="costura.jpg.jpg" alt="Posa mate con costura">
+          <img src="cuerotiento.jpg.heic" alt="Posa mate de cuero">
+        </div>
       </div>
+      <p class="indicador-fotos">DESLIZÁ PARA VER MÁS · ·</p>
       <h3>Posa mate con costura</h3>
       <p class="precio">$ 495</p>
     </article>
@@ -500,6 +539,26 @@ footer .estrella {
       </div>
       <h3>Mate de algarrobo</h3>
       <p class="precio">$ 1.490</p>
+    </article>
+
+    <!-- MATERA DE CUERO -->
+
+    <article class="producto" onclick="abrirProducto(this)">
+      <div class="foto">
+        <img src="materacuero.jpg.JPG" alt="Matera de cuero">
+      </div>
+      <h3>Matera de cuero</h3>
+      <p class="precio">$ 1.990</p>
+    </article>
+
+    <!-- YERBERA -->
+
+    <article class="producto" onclick="abrirProducto(this)">
+      <div class="foto">
+        <img src="yerbera.jpg.heic" alt="Yerbera">
+      </div>
+      <h3>Yerbera</h3>
+      <p class="precio">$ 290</p>
     </article>
 
   </div>
@@ -566,7 +625,7 @@ footer .estrella {
 
 <script>
 function abrirProducto(producto) {
-  const imagen = producto.querySelector("img");
+  const imagen = producto.querySelector(".foto img");
   const nombre = producto.querySelector("h3");
   const precio = producto.querySelector(".precio");
 
